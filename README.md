@@ -1,0 +1,2 @@
+# snsproj
+text generation
